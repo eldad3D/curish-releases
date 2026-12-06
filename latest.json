@@ -1,8 +1,8 @@
 {
  "desktop": {
-  "version": "0.7.9",
-  "manifest": "manifests/0.7.9.json",
-  "notes": "\u2022 Laptop screens: Curish opens fitted to the screen - the filter rows and buttons squeeze instead of pushing the details panel off the right edge.",
-  "sig": "q9XfONTD4zdOi2w/s4m/8o+BjM2s3X1uCUA9bO32gVJI4CnPNhpkhDE9FEca3ygjjlqzmqnEhgS/BA7T5yRwCA=="
+  "version": "0.8.0",
+  "manifest": "manifests/0.8.0.json",
+  "notes": "\u2022 Filter lists (Subject, Species, Place, Tag) show how many photos each value has, e.g. \"zebra  (38)\", and scroll when long: a list with a visible scrollbar (drag it or use the mouse wheel).\n\u2022 Publish no longer says \"Published\" when the upload failed (a .bat can hide its program's exit code); a \"Not published: ...\" line from an output counts as a failure and is shown.\n\u2022 Describe: a new box in the details panel - what the photo looks like (gaze, view, action, light, mood...) as word chips, for searches in Colajio and the other apps. Tap a word to add / take it off; with several photos selected it applies to all. Fill lets the AI on this computer add the words it is sure of (it never changes yours; Stop works). The search box finds these words too. Not tags: no filter, nothing in the Tags card. Saved in the .pnfo (describe) and library.json. Describe all not yet described (button in the box, and in the AI menu) fills every Library photo with no words yet, one at a time in the background (\"37 of 640\", Stop; run again to continue). Local only: Ollama on 127.0.0.1.",
+  "sig": "a3lW2CUteb/pFohMq1qWK1pkG0tMkCzXPnkN/OyE+BQ1uz8uVjJfnGNw64WK9HmYY9iV4dxc+XPuD0fw9a9uAg=="
  }
 }
